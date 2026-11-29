@@ -2,6 +2,18 @@
   "schema": 1,
   "device": "esp1-monet",
   "current": {
+    "version": "2.14.1",
+    "published": "2026-11-29",
+    "summary": "L'app riprende il monitoraggio automaticamente quando torna in primo piano dopo una pausa per inattività.",
+    "notes": [
+      "Al rientro dal background, se la sessione è scaduta, l'app si ricarica e riapre la scheda Termostato.",
+      "Se la sessione scade mentre la pagina è visibile, puoi riprendere dal pulsante «Ricarica»."
+    ],
+    "file": "firmware/esp1-monet-v2.14.1.emu",
+    "size": 2562872,
+    "sha256": "b52df94e9abd354ecfb55a4a9233ecf3a75f75875fa1155960867ec57bfe8c98"
+  },
+  "previous": {
     "version": "2.14.0",
     "published": "2026-11-28",
     "summary": "Lo Storico ha controlli di zoom più discreti e permette di spostarsi nel tempo trascinando la scala degli orari.",
@@ -13,18 +25,5 @@
     "file": "firmware/esp1-monet-v2.14.0.emu",
     "size": 2562872,
     "sha256": "1ba8fb3b663ab8fe3fde2eef4ed07414f698335917e547d19afd9b3c78012cf8"
-  },
-  "previous": {
-    "version": "2.13.0",
-    "published": "2026-11-28",
-    "summary": "Il grafico dello Storico ora si può ingrandire sull’asse del tempo per esaminare un giorno o un orario in dettaglio.",
-    "notes": [
-      "Usa i pulsanti + e −, il gesto a due dita su mobile o Ctrl/Cmd e rotella sul grafico. Il riquadro mantiene le stesse dimensioni.",
-      "A grafico ingrandito, spostati nel tempo con le frecce o muovi due dita insieme. Il pulsante di ripristino torna alla vista completa.",
-      "Lo zoom usa i dati già caricati. Toccando una banda puoi ancora vedere i suoi orari di inizio e fine."
-    ],
-    "file": "firmware/esp1-monet-v2.13.0.emu",
-    "size": 2562872,
-    "sha256": "58fc7a2c6f1d4962af7657750caedc34b91c5653ecabc36fad3c9e15244584ce"
   }
 }
