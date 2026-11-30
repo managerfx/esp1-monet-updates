@@ -2,6 +2,19 @@
   "schema": 1,
   "device": "esp1-monet",
   "current": {
+    "version": "2.15.0",
+    "published": "2026-11-30",
+    "summary": "Il riquadro delle bande dello Storico mostra anche il tempo trascorso fra inizio e fine.",
+    "notes": [
+      "Tocca una banda del grafico per leggere la durata insieme agli orari di Inizio e Fine, ad esempio 2 h 15 min.",
+      "La durata usa gli stessi estremi della banda anche durante lo zoom ed e' calcolata come tempo realmente trascorso, compresi mezzanotte e cambio di ora legale o solare.",
+      "Gli intervalli lunghi sono espressi in giorni, ore, minuti e secondi. Verifiche automatiche e compilazione eseguite; prova sul dispositivo non eseguita."
+    ],
+    "file": "firmware/esp1-monet-v2.15.0.emu",
+    "size": 2562872,
+    "sha256": "b062f92fc0d063cafdf45e35611071276ceb4253d61e2ad97b0b313570405a18"
+  },
+  "previous": {
     "version": "2.14.1",
     "published": "2026-11-29",
     "summary": "L'app riprende il monitoraggio automaticamente quando torna in primo piano dopo una pausa per inattività.",
@@ -12,18 +25,5 @@
     "file": "firmware/esp1-monet-v2.14.1.emu",
     "size": 2562872,
     "sha256": "b52df94e9abd354ecfb55a4a9233ecf3a75f75875fa1155960867ec57bfe8c98"
-  },
-  "previous": {
-    "version": "2.14.0",
-    "published": "2026-11-28",
-    "summary": "Lo Storico ha controlli di zoom più discreti e permette di spostarsi nel tempo trascinando la scala degli orari.",
-    "notes": [
-      "I tasti + e − rimangono dentro il riquadro del grafico con icone piccole e fondo trasparente.",
-      "Quando ingrandisci, vedi l’intervallo mostrato e puoi tornare al periodo selezionato con «Vista completa».",
-      "Trascina la scala degli orari per spostarti nel tempo durante lo zoom. Puoi usare anche le frecce della tastiera sulla scala."
-    ],
-    "file": "firmware/esp1-monet-v2.14.0.emu",
-    "size": 2562872,
-    "sha256": "1ba8fb3b663ab8fe3fde2eef4ed07414f698335917e547d19afd9b3c78012cf8"
   }
 }
